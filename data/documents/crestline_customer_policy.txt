@@ -1,0 +1,23 @@
+CRESTLINE CLOUD — CUSTOMER BILLING, REFUND & SUPPORT POLICY
+Document ID: CL-SUP-2026-02 | Last Updated: 1 February 2026
+
+1. SUBSCRIPTION PLANS AND BILLING
+Crestline Cloud offers three subscription tiers:
+- Starter Plan: INR 2,499 per month (up to 5 seats, 20 GB storage, Standard Support).
+- Growth Plan: INR 8,999 per month (up to 25 seats, 200 GB storage, Priority Support).
+- Enterprise Plan: Custom annual pricing (unlimited seats, custom storage, Dedicated TAM and SLA).
+All self-service plans renew automatically at the end of each billing cycle unless cancelled before the renewal date.
+
+2. REFUND POLICY
+- Monthly Starter and Growth plans: Customers may request a full refund within 14 calendar days of the original purchase date. Approved refunds return to the original payment method within 7 to 10 business days.
+- Annual Starter and Growth plans: Eligible for a pro-rata refund covering unused whole months remaining in the term, minus a 15 percent early-termination administration fee.
+- Enterprise contracts: Not covered by the 14-day self-service refund policy. Enterprise cancellations and credits follow the signed Master Service Agreement (MSA), which generally requires 60 days written notice before renewal.
+- Overage and usage-based charges: Add-on charges such as extra document indexing packs, excess API calls, and additional storage are non-refundable because cloud infrastructure costs have already been incurred.
+
+3. SUPPORT PLANS AND RESPONSE SLAs
+- Standard Support (Starter): Email support Monday to Friday, 9:00 AM to 6:00 PM IST. First response within 24 business hours.
+- Priority Support (Growth): Email and live chat support Monday to Saturday, 8:00 AM to 8:00 PM IST. First response within 4 business hours for urgent production issues.
+- Dedicated Support (Enterprise): 24x7 phone and Slack channel with a named Technical Account Manager. Critical outage acknowledgement within 30 minutes (99.9% uptime SLA).
+
+4. ACCOUNT CANCELLATION AND DATA EXPORT
+Customers may cancel self-service subscriptions from Billing Settings at any time without calling support. After cancellation takes effect, workspace data remains downloadable in JSON and PDF format for exactly 30 calendar days. On day 31, all customer documents and vector indexes are permanently purged from active databases and cannot be restored.
